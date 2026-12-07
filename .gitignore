@@ -1,0 +1,46 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Build
+build/
+dist/
+*.egg-info/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Environment & Build Files
+*.tsbuildinfo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/

@@ -1,0 +1,31 @@
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Environment Variables
+python-dotenv
+
+# AI / LLM Integration
+langchain
+langchain-groq
+
+# HTTP Requests
+httpx
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
