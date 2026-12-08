@@ -1,10 +1,7 @@
-
 from enum import Enum
-
 class UserRole(str, Enum):
     CUSTOMER = "customer"
     ADMIN = "admin"
-
 
 class TicketStatus(str, Enum):
     OPEN = "open"

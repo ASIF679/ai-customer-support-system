@@ -1,16 +1,21 @@
 
 from uuid import UUID
+from datetime import datetime
 
 from sqlalchemy import (
-    String, ForeignKey, Index
+    String,
+    ForeignKey,
+    Index,
+    DateTime,
+    func,
 )
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from app.database.base import Base, UUIDMixin, TimestampMixin
+from backend.app.database.base import Base, UUIDMixin
 
 
-class TicketEvent(Base, UUIDMixin, TimestampMixin):
+class TicketEvent(Base, UUIDMixin):
     __tablename__ = "ticket_events"
 
     ticket_id: Mapped[UUID] = mapped_column(
@@ -24,19 +29,30 @@ class TicketEvent(Base, UUIDMixin, TimestampMixin):
     )
 
     event_type: Mapped[str] = mapped_column(
-        String(100), nullable=False
+        String(100),
+        nullable=False
     )
 
     old_value: Mapped[dict | None] = mapped_column(
-        JSONB, nullable=True
+        JSONB,
+        nullable=True
     )
 
     new_value: Mapped[dict | None] = mapped_column(
-        JSONB, nullable=True
+        JSONB,
+        nullable=True
     )
 
     details: Mapped[dict] = mapped_column(
-        JSONB, nullable=False, default=dict
+        JSONB,
+        nullable=False,
+        default=dict
+    )
+
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        nullable=False
     )
 
     ticket = relationship(

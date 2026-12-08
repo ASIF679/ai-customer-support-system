@@ -2,8 +2,8 @@
 from sqlalchemy import String, Boolean, Index, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy import Enum as SAEnum
-from app.database.base import Base, UUIDMixin, TimestampMixin
-from app.models.enums import UserRole
+from backend.app.models.enums import UserRole
+from backend.app.database.base import Base, UUIDMixin, TimestampMixin
 
 
 class User(Base, UUIDMixin, TimestampMixin):

@@ -1,4 +1,3 @@
-
 from uuid import UUID
 from decimal import Decimal
 
@@ -9,7 +8,7 @@ from sqlalchemy import (
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from app.database.base import Base, UUIDMixin, TimestampMixin
+from backend.app.database.base import Base, UUIDMixin, TimestampMixin
 
 class AIAnalysis(Base, UUIDMixin, TimestampMixin):
     __tablename__ = "ai_analyses"

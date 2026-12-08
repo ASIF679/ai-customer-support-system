@@ -1,7 +1,7 @@
 
 from sqlalchemy import String, Text, Boolean, Index, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from app.database.base import Base, UUIDMixin, TimestampMixin
+from backend.app.database.base import Base, UUIDMixin, TimestampMixin
 
 class Department(Base, UUIDMixin, TimestampMixin):
     __tablename__ = "departments"

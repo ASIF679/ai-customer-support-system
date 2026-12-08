@@ -1,11 +1,10 @@
-
-from app.models.user import User
-from app.models.department import Department
-from app.models.ticket import Ticket
-from app.models.ticket_message import TicketMessage
-from app.models.ai_analysis import AIAnalysis
-from app.models.ticket_event import TicketEvent
-from app.models.refresh_token import RefreshToken
+from .user import User
+from .department import Department
+from .ticket import Ticket
+from .ticket_message import TicketMessage
+from .ai_analysis import AIAnalysis
+from .ticket_event import TicketEvent
+from .refresh_token import RefreshToken
 
 __all__ = [
     "User",

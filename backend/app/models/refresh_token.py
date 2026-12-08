@@ -9,7 +9,7 @@ from sqlalchemy import (
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from app.database.base import Base, UUIDMixin, TimestampMixin
+from backend.app.database.base import Base, UUIDMixin, TimestampMixin
 
 
 class RefreshToken(Base, UUIDMixin, TimestampMixin):
